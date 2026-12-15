@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://waka-surinaams-den-bosch.krasnovaanastasiia.workers.dev/sitemap.xml

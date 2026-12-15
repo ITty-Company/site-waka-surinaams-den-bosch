@@ -1,0 +1,10 @@
+// Cloudflare Workers (static assets) — Waka Surinaams, station 's-Hertogenbosch. Публикует Анастасия: npx wrangler deploy (см. README.md).
+{
+  "name": "waka-surinaams-den-bosch",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
